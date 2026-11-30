@@ -22,4 +22,4 @@ SQL, Python (Pandas), Excel, Google Sheets, Google Forms, Google Colab
 
 - [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdmyoln31iQJ8SdTsX83nrozqPwCjS7LzHxaJ6ulDHXhFffsQ/viewform)
 - [Таблица с анализом расходов](vacation_analysis.xlsx)
-- [Анализ городов в Jupyter Notebook](city_analysis.ipynb)
+- [Анализ городов в Collab](city_analysis.ipynb)
