@@ -24,8 +24,8 @@
 
 ## Файлы
 
-- `vacation_data.xlsx` — таблица с данными и аналитическим отчетом.
-- `city_analysis.ipynb` — обработка и анализ данных в Python.
+- `vacation_data.xlsx` - таблица с данными и аналитическим отчетом.
+- `city_analysis.ipynb` - обработка и анализ данных в Python.
 
 ## Ссылки
 
