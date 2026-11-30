@@ -30,5 +30,5 @@
 ## Ссылки
 
 - [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdmyoln31iQJ8SdTsX83nrozqPwCjS7LzHxaJ6ulDHXhFffsQ/viewform)
-- [Excel-отчет](ВСТАВЬ_СКОПИРОВАННУЮ_ССЫЛКУ)
+- [Excel-отчет](Система аналитики для учета и планирования отпусков.xlsx)
 - [Google Colab](Извлечение_данных_о_городах.ipynb)
