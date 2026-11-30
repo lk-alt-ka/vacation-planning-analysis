@@ -22,4 +22,4 @@ SQL, Python (Pandas), Excel, Google Sheets, Google Forms, Google Colab
 
 - [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdmyoln31iQJ8SdTsX83nrozqPwCjS7LzHxaJ6ulDHXhFffsQ/viewform)
 - [Excel-отчет](vacation_analysis.xlsx)
-- [Google Colab](city_analysis.ipynbх.ipynb)
+- [Google Colab](city_analysis.ipynb)
